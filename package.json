@@ -1,0 +1,53 @@
+{
+  "name": "dh-rebirth",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "dev": "npm run content:sync && vite dev --host 127.0.0.1",
+    "content:sync": "node scripts/sync-content.mjs",
+    "build": "npm run content:sync && vite build",
+    "start": "node scripts/local-preview.mjs",
+    "art:convert": "bash scripts/convert-art.sh",
+    "lint": "npm run lint:js && npm run lint:css",
+    "lint:js": "eslint . --max-warnings 0",
+    "lint:css": "stylelint \"src/**/*.{css,svelte}\" --max-warnings 0",
+    "lint:html": "html-validate --max-warnings 0 \"build/**/*.html\"",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json --fail-on-warnings",
+    "test": "node --test tests/core.test.mjs",
+    "test:full": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "svelte:tools": "npm exec --yes --package @sveltejs/mcp@0.1.31 -- svelte-mcp",
+    "verify:public": "node scripts/verify-public-build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.2.0",
+    "minisearch": "^7.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.5.1",
+    "@sveltejs/vite-plugin-svelte": "^7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.15.0",
+    "html-validate": "^11.27.0",
+    "marked": "^18.0.0",
+    "parse5": "^8.0.0",
+    "playwright": "^1.61.0",
+    "postcss-html": "^2.0.1",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0",
+    "svelte": "^5.45.0",
+    "svelte-check": "^4.3.0",
+    "typescript": "^6",
+    "vite": "^8",
+    "yaml": "^2.8.0"
+  },
+  "license": "MIT"
+}

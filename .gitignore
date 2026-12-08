@@ -1,0 +1,14 @@
+node_modules/
+.svelte-kit/
+build/
+.cache/
+static/data/
+static/sources/
+__pycache__/
+playwright-report/
+.DS_Store
+src/lib/generated/
+static/licenses/
+.env
+.env.*
+test-results/

@@ -1,0 +1,10 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "attribute-boolean-style": "off",
+    "attribute-empty-style": "off",
+    "no-trailing-whitespace": "off",
+    "prefer-native-element": ["error", { "mapping": { "listbox": ["select", "ul"] } }],
+    "void-style": "off"
+  }
+}
