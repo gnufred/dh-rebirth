@@ -51,7 +51,7 @@ const extensions = new Map([
   ['_app', ['.css', '.js', '.json', '.woff', '.woff2']],
   ['art', ['.webp']], ['data', ['.json']], ['licenses', ['.md', '.txt']],
 ]);
-const topLevelFiles = new Set(['index.html', 'mark.svg']);
+const topLevelFiles = new Set(['index.html', 'mark.svg', 'sitemap.xml']);
 const topLevelDirectories = new Set([...locales, '_app', 'art', 'data', 'licenses']);
 const restricted = /(?:the void\s*(?:#|%23)[45]|-void[45]\b|\/sources\/(?:blood-hunter|summoner)\.pdf|colossus--|campaign-rule--|campaign--(?:the-|five-|beast-|motherboard|colossus-|castle-|reign-|dark-|journey-)|\/home\/[^/\s"'\\]+\/|\/local\/character-portrait)/iu;
 for (const entry of await readdir(root, { recursive: true, withFileTypes: true })) {

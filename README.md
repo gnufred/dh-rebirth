@@ -22,6 +22,8 @@ Install Git LFS before cloning to download the artwork. If a checkout contains a
 
 Deploy build/ at the root of any static host. For a subpath, build with DH_BASE_PATH=/your-repository. In GitHub Pages settings, select **GitHub Actions** as the source. The workflow deploys the public branch using the site’s configured base path.
 
+Canonical links always point to the corresponding GitHub Pages URL, including in builds for a mirror. Keep mirror pages crawlable so search engines can read those links. Use the sitemap from the primary site. [DH Rebirth sitemap](https://gnufred.dev/dh-rebirth/sitemap.xml)
+
 See [AGENTS.md](AGENTS.md) for the development checks, publishing check, and artwork workflow.
 
 ## Licenses
