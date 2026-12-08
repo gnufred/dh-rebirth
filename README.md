@@ -1,10 +1,10 @@
 # DH Rebirth
 
-An independent, non-commercial Daggerheart-compatible demo built with Svelte. Read the SRD 2.0 reference in English or French, plan a character, prepare and run an encounter, and explore mixed ancestries.
+An independent, non-commercial Daggerheart-compatible reference and toolkit built with Svelte. Read the SRD 2.0 reference in English or French, plan a character, prepare and run an encounter, and explore mixed ancestries.
 
-## Use the demo
+## Use DH Rebirth
 
-[Open the live demo](https://gnufred.github.io/dh-rebirth-demo/)
+[Open DH Rebirth](https://gnufred.github.io/dh-rebirth/)
 
 Open **Learn & Play** for examples and quick rules explanations. Use **Library** to read SRD topics in order. **Ctrl+K** searches both languages. The interface follows your device’s light or dark theme.
 
